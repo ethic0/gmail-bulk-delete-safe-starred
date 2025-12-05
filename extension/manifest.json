@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Bulk Delete Gmail Emails — Keep Starred Safe",
+  "short_name": "Gmail Bulk Delete",
+  "version": "1.0.0",
+  "description": "Bulk delete Gmail emails by sender while automatically keeping starred messages safe. Runs locally in your browser.",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*"
+  ],
+  "icons": {
+    "16": "bulk_delete_icon_16.png",
+    "48": "bulk_delete_icon_48.png",
+    "128": "bulk_delete_icon_128.png",
+    "512": "bulk_delete_icon_512.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "bulk_delete_icon_16.png",
+      "48": "bulk_delete_icon_48.png",
+      "128": "bulk_delete_icon_128.png"
+    }
+  }
+}

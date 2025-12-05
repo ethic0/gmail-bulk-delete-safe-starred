@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Gmail Bulk Deleter</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 10px;
+        min-width: 260px;
+      }
+      label {
+        font-size: 13px;
+        display: block;
+        margin-bottom: 4px;
+      }
+      input[type="text"] {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 6px 8px;
+        margin-bottom: 8px;
+        font-size: 13px;
+      }
+      button {
+        width: 100%;
+        margin-top: 6px;
+        padding: 6px 8px;
+        font-size: 14px;
+        cursor: pointer;
+      }
+      #status {
+        margin-top: 8px;
+        font-size: 12px;
+        min-height: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Gmail Bulk Deleter</h3>
+
+    <label for="searchTerm">Sender (domain or email)</label>
+    <input
+      id="searchTerm"
+      type="text"
+      placeholder="linkedin.com"
+      value="linkedin.com"
+    />
+
+    <p style="font-size: 11px; margin-top: 0">
+      The extension will search Gmail for <code>from:&lt;this-value&gt;</code>
+      and keep deleting until no emails are left.
+    </p>
+
+    <button id="start">Start deleting</button>
+    <button id="stop">Stop</button>
+    <div id="status"></div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
