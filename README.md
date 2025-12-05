@@ -58,9 +58,126 @@ All operations happen directly on Gmail pages you open yourself.
 
 ### 🛠 Development
 
-Clone the repo:
+#### Clone the repo:
 
 ```bash
 git clone https://github.com/ethic0/gmail-bulk-delete-safe-starred.git
 cd gmail-bulk-delete-safe-starred/extension
 ```
+
+### 🛠 Run Locally (Development Setup)
+
+Load extension into Chrome:
+
+Open Chrome → chrome://extensions/
+
+Enable Developer mode (top-right toggle)
+
+Click Load unpacked
+
+Select the extension/ folder from this project
+
+### 📌 After modifying any code:
+
+Go back to chrome://extensions/ → click Reload
+
+Refresh your Gmail tab window
+
+### 🔍 Debugging
+
+To see logs and automation status:
+
+Open Gmail tab
+
+```bash
+Windows/Linux: Ctrl + Shift + J
+Mac: Cmd + Option + J
+```
+
+Open Developer Console:
+
+You should see something like this:
+
+```csharp
+[GmailCleaner] Starting deletion loop...
+[GmailCleaner] Selection applied...
+```
+
+### ⭐ Testing Star Protection
+
+Star a few emails from the target sender
+
+Run the extension
+
+Confirm starred messages remain untouched while only unstarred emails are deleted 👍
+
+### 🔧 How It Works
+
+Install extension
+
+Go to Gmail → https://mail.google.com
+
+Enter a sender like:
+
+linkedin.com
+
+amazon.in
+
+noreply@example.com
+
+Click Start deleting
+
+Extension automatically:
+
+Searches using from:<sender>
+
+Selects only non-starred messages
+
+Deletes them in loops
+
+Stops when nothing left to clean
+
+➡️ The extension never asks for Gmail API access — it only automates clicks inside Gmail’s UI.
+
+### 🔐 Privacy
+
+Your inbox data remains 100% on your device:
+
+❌ No data collection
+
+❌ No tracking
+
+❌ No analytics
+
+❌ No external requests
+
+✔ Local-only browser automation
+
+### ⚠️ Notes & Limitations
+
+Works only on Desktop Chrome
+
+Gmail layout must be table-style inbox
+
+Gmail UI changes can impact selectors (report via Issues)
+
+### 💡 Roadmap
+
+Option: Delete starred messages too
+
+Multi-sender cleanup
+
+Pause / Resume automation
+
+Dark theme icons
+
+Browser support expansion (Brave, Edge)
+
+### PRs welcome! 💙
+
+🧑‍💻 Author
+
+ethic0
+🇮🇳 India
+
+If you find this useful, please ⭐ the repo!
